@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><title>竹夢園報價系統</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"></head>
-<body style="font:18px sans-serif;padding:40px 20px;color:#1b5741"><p id="m">報價系統載入中…</p>
+<body style="font:18px sans-serif;padding:40px 20px;color:#1f1f1f"><p id="m">報價系統載入中…</p>
 <script>
 (async function(){
   var U='https://script.google.com/macros/s/AKfycbyn3_gya76s6zAippVetQBCLmr0QSp6dlU1spvHy2N05yG6GQuik1aUVYUxD9HNsWUF/exec',K='zmyq_page',c=null;
+  if(document.readyState==='loading')await new Promise(function(ok){document.addEventListener('DOMContentLoaded',ok);});
   function run(h){document.open();document.write(h.split('API_URL_'+'HERE').join(U));document.close();}
   async function get(){var r=await fetch(U+'?page=1',{credentials:'omit'}),h=await r.text();if(!/^<!DOCTYPE html>/.test(h)||!/<\/html>\s*$/.test(h))throw new Error('bad');try{localStorage.setItem(K,h);}catch(e){}return h;}
   try{c=localStorage.getItem(K);}catch(e){}
